@@ -9,7 +9,7 @@
   emacs.enable = false;
   tmux.enable = true;
   yt-dlp.enable = true;
-  devenv.enable = false;
+  devenv.enable = true;
   neovim.enable = true;
   rclone.enable = true;
 

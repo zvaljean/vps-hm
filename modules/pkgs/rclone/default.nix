@@ -4,11 +4,6 @@
   lib,
   ...
 }: {
-  _class = "homeManager";
-  programs.rclone = {
-    enable = true;
-  };
-
   options.rclone = {
     enable = lib.mkEnableOption "the rclone trigger";
   };
