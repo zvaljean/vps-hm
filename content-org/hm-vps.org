@@ -83,6 +83,9 @@
   }
 #+end_src
 
+#+RESULTS:
+: <LAMBDA>
+
 **** env
 - https://nix.dev/manual/nix/2.34/command-ref/conf-file.html#conf-max-substitution-jobs
 #+begin_src nix :tangle (concat hm-home "env.nix") :mkdirp yes
@@ -202,6 +205,9 @@
         gnutar
         tree-sitter
         gcc
+
+        rclone
+        pass
       ;
     };
   }

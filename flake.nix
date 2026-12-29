@@ -18,8 +18,8 @@
     pkgs = inputs.nixpkgs.legacyPackages.${system};
     mkHome = {
       username,
-      homeDirectory,
-      extraModules ? [],
+        homeDirectory,
+        extraModules ? [],
     }:
       inputs.home-manager.lib.homeManagerConfiguration {
         inherit pkgs;
