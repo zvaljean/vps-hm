@@ -11,6 +11,7 @@
   yt-dlp.enable = true;
   devenv.enable = false;
   neovim.enable = true;
+  rclone.enable = true;
 
   services.frps = {
     enable = true;
